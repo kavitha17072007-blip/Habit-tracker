@@ -1,10 +1,12 @@
 {
-	"compilerOptions": {
-		"target": "ES2024",
-		"module": "Node16",
-		"moduleResolution": "node16",
-		"resolveJsonModule": true,
-		"jsx": "preserve"
-	},
-	"exclude": ["node_modules"]
+  "compilerOptions": {
+    "target": "ES2024",
+    "module": "Node16",
+    "moduleResolution": "node16",
+    "resolveJsonModule": true,
+    "jsx": "preserve",
+    "strict": true, // added strict mode
+    "esModuleInterop": true // added for better module interoperability
+  },
+  "exclude": ["node_modules"]
 }
